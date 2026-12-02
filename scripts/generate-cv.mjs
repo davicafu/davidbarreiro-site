@@ -25,8 +25,8 @@ const PROJECT_ONE_LINERS = {
     'Event-driven analytics: ingestion, ETL and metrics with Go, DuckDB, ClickHouse and PostgreSQL.',
   observekit: 'End-to-end observability stack: OpenTelemetry, tracing, Prometheus, Grafana and Superset.',
   'CLI Suite': 'Go CLI toolkit for engineering workflows: data quality, API audits, benchmarks and migrations.',
-  'CLI Games Collection':
-    'Terminal games as an architecture lab: game loops, collision systems and reusable engine patterns.'
+  'Retro Games Collection':
+    'Terminal games as an architecture lab, also playable on the web (desktop and mobile).'
 };
 
 const BROWSER_CANDIDATES = [

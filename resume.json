@@ -90,9 +90,9 @@
       "highlights": ["Go", "Automation", "Benchmarking", "OpenSpec", "Testing"]
     },
     {
-      "name": "CLI Games Collection",
+      "name": "Retro Games Collection",
       "url": "https://github.com/davicafu/retro-games-collection",
-      "description": "Progressive terminal game collection used as a technical playground for architecture and algorithmic practice. The roadmap advances from grid-based games (Snake, Sokoban) to physics and action loops (Flappy, Breakout, Space Invaders), and then to more complex systems (Pac-Man style AI, Asteroids movement, platformers, Tetris). It is intentionally structured to improve game loops, input handling, collision systems, and reusable engine patterns.",
+      "description": "Progressive terminal game collection used as a technical playground for architecture and algorithmic practice. The roadmap advances from grid-based games (Snake, Sokoban) to physics and action loops (Flappy, Breakout, Space Invaders), and then to more complex systems (Pac-Man style AI, Asteroids movement, platformers, Tetris). It is intentionally structured to improve game loops, input handling, collision systems, and reusable engine patterns. The games also compile to WebAssembly and can be played in the browser on desktop and mobile.",
       "highlights": [
         "Game Loops",
         "Collision Systems",
