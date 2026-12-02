@@ -16,7 +16,8 @@ const mirroredEntries = [
   'cv-professional.pdf',
   'cv-jsonresume.pdf',
   'robots.txt',
-  'sitemap.xml'
+  'sitemap.xml',
+  'play'
 ];
 
 await mkdir(publicDir, { recursive: true });
