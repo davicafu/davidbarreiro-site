@@ -1,7 +1,7 @@
 {
   "headers": [
     {
-      "source": "/(.*)\\.(js|css|png|jpg|jpeg|gif|svg|webp|avif|woff2)",
+      "source": "/((?!play/).*)\\.(js|css|png|jpg|jpeg|gif|svg|webp|avif|woff2)",
       "headers": [
         {
           "key": "Cache-Control",
